@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Pembayaran — Ditozz || Galaxsy</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: radial-gradient(circle at 20% 20%, #0b0033, #000010 80%);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 1.8em;
+      margin: 0;
+    }
+    p {
+      color: #ccc;
+    }
+    .card {
+      background: rgba(30, 30, 60, 0.8);
+      border-radius: 15px;
+      margin: 20px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      text-align: center;
+    }
+    .method-logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .card h2 {
+      margin: 10px 0;
+      font-size: 1.4em;
+      color: #00bcd4;
+    }
+    .card p {
+      margin: 5px 0;
+      color: #ddd;
+    }
+    .copy-btn {
+      background: linear-gradient(45deg, #00bcd4, #6200ea);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+    .copy-btn:hover {
+      opacity: 0.8;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+    @keyframes galaxy {
+      0% { background-position: 0 0; }
+      100% { background-position: 1000px 1000px; }
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: url('https://i.ibb.co/6RfZ3Rm/galaxy-bg.jpg') repeat;
+      background-size: cover;
+      opacity: 0.15;
+      z-index: -1;
+      animation: galaxy 120s linear infinite;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://files.catbox.moe/6fzv9i.jpg" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <h1>Daftar Pembayaran — Ditozz || Galaxsy</h1>
+    <p>Metode pembayaran praktis, cepat, dan rapi</p>
+  </header>
+
+  <section class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/GoPay_logo.svg" alt="GoPay" class="method-logo">
+    <h2>GoPay</h2>
+    <p>Nomor / Rekening: <b>085786291181</b></p>
+    <p>Atas Nama: <b>PUJIXXX</b></p>
+    <button class="copy-btn" onclick="copyText('083138355050')">Salin Nomor</button>
+  </section>
+
+  <section class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/DANA_logo.svg" alt="DANA" class="method-logo">
+    <h2>DANA</h2>
+    <p>Nomor / Rekening: <b>085786291181</b></p>
+    <p>Atas Nama: <b>PUJIXX</b></p>
+    <button class="copy-btn" onclick="copyText('081234567890')">Salin Nomor</button>
+  </section>
+
+  <section class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/QRIS_logo.svg" alt="QRIS" class="method-logo">
+    <h2>QRIS</h2>
+    <p>Pindai kode QR berikut untuk membayar</p>
+    <img src="/mnt/data/1001313226.png" alt="https://files.catbox.moe/6fzv9i.jpg" style="width:200px;border-radius:10px;margin-top:10px;">
+  </section>
+
+  <footer>
+    © 2025 Ditozz || Galaxsy Payment Portal — Semua hak dilindungi.
+  </footer>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text);
+      alert("Nomor berhasil disalin: " + text);
+    }
+  </script>
+</body>
+</html>
